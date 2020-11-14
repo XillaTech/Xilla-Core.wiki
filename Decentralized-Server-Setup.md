@@ -1,4 +1,4 @@
-­# Main Features<br>
+# ­Main Features<br>
     1. Message Log (Local) – Stores all incoming and outgoing messages in a file.<br>
     2. Server Map (Local & Shared) – Stores a map of all possible servers as well as a ping. These are checked for up-time and reliability. The top 3 with the best connection and reliability will be used.<br>
     3. Update Log (Local & Shared) – Stores all variable changes<br>
