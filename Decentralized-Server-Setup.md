@@ -7,6 +7,6 @@
     6. Authentication (Universal) – An authentication key is created and required by default. It can be a key of any length. However the default is a pseudo-random 2048 character string including A-Z,a-z,0-9 <br>
     7. Broadcast Log (Local and Shared) – This is a broadcast log of all major events. This is highly prioritized as this needs to be up to date. All contracts, connections, disconnections; will be stored here.<br>
 
-<br><br>
+<br>
 ## How connecting would work<br>
 For a server to connect to the network, you need to know one of the connection points. Every server is a connection point unless specially disabled. When you connect the server will give you a response with a server map. This map allows you to ping every server in the system and determine which are the best ones to communicate with.
