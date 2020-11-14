@@ -10,3 +10,7 @@
 <br><br>
 ## How connecting would work<br>
 For a server to connect to the network, you need to know one of the connection points. Every server is a connection point unless specially disabled. When you connect the server will give you a response with a server map. This map allows you to ping every server in the system and determine which are the best ones to communicate with.
+
+<br><br>
+## Notes<br>
+Honestly I am considering switching over all authentication to an rsa key based system. All servers would have a private key, and you would require a server connection point and public key to join the network. The public keys would be stored in a main index. Private keys would remain 100% private. These would also be used to encrypt all data being sent between servers. I am not sure how this would work entirely yet and I want to develop the core system. So I will definitely be looking to add this in the future before the software is publicly released.
